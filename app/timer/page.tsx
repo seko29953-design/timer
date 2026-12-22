@@ -289,7 +289,7 @@ export default function TimerPage() {
                     {/* BRAND */}
                     <div className="flex items-center gap-4">
                         <img
-                            src="/fsa-logo.png"
+                            src="https://seko29953-design.github.io/timer/fsa-logo.png"
                             alt="FSA Logo"
                             className="w-12 h-12 object-contain"
                         />
